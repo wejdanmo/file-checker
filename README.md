@@ -13,3 +13,7 @@ A Python tool to detect suspicious files based on their extension.
 3. Get the result
 
 ## Example
+Enter file path: C:\Users\test.exe
+
+🔍 Checking file: test.exe
+⚠️ Warning: This file is suspicious!
